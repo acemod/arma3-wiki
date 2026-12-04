@@ -1,0 +1,36 @@
+name: ctrlSetProperty
+description: Sets one or multiple given properties of given control.
+groups:
+- GUI Control
+syntax:
+- call: !Binary
+  - control
+  - property
+  ret:
+  - Nothing
+  - null
+  params:
+  - name: control
+    type: Control
+  - name: property
+    type: Unknown
+- call: !Binary
+  - control
+  - properties
+  ret:
+  - Nothing
+  - null
+  params:
+  - name: control
+    type: Control
+  - name: properties
+    type: Unknown
+argument_loc: Local
+effect_loc: Local
+since:
+  arma_3:
+    major: 2
+    minor: 24
+examples:
+- <sqf>_ctrl ctrlSetProperty ["x", 0.015];</sqf>
+- "<sqf>_ctrl ctrlSetProperty #{\n\t\"x\": 0.015, \n\t\"colorBackground\": [1, 0.4, 1, 1]\n}</sqf>"
