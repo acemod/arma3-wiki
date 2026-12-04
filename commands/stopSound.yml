@@ -1,16 +1,15 @@
 name: stopSound
-description: Terminates the given sound
+description: Terminates the given sound. If sound object provided, such as [[say3D]] and there is .lip file playback attached, this playback will also terminate.
 groups:
 - Sounds
 syntax:
-- call: !Unary id
+- call: !Unary sound
   ret:
   - Nothing
   - null
   params:
-  - name: id
-    description: id returned by [[playSoundUI]] and [[playSound3D]] commands{{Feature|important|Sound ids are '''local'''.}}
-    type: Number
+  - name: sound
+    type: Unknown
 argument_loc: Unspecified
 effect_loc: Local
 since:
