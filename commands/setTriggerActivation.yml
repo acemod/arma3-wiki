@@ -12,6 +12,7 @@ syntax:
   - - by
     - type
     - repeating
+    - persistent
   ret:
   - Nothing
   - null
@@ -26,6 +27,15 @@ syntax:
   - name: repeating
     description: activation can happen repeatedly
     type: Boolean
+  - name: persistent
+    description: when [[false]] stops persistent condition execution and vehicle list building on non-repeating trigger; is ignored in radio and repeating triggers
+    type: Boolean
+    optional: true
+    default: '[[true]]'
+    since:
+      arma_3:
+        major: 2
+        minor: 24
 argument_loc: Global
 effect_loc: Local
 since:
