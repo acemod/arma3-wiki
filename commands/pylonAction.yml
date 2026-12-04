@@ -1,0 +1,52 @@
+name: pylonAction
+description: |-
+  Executes an action on a specific pylon. MP effect and locality depend on the specific action.<br><br>
+  Components and their actions:<br>
+  CameraComponent
+  * SetLightState (arg bool, ret none)
+  * GetLightState (arg none, ret bool)
+  <br>
+  TransportPylonsComponent (pylon index -1, no component name, no component index)<br>
+  * GetLastFiredPylonIndex (no arg, ret scalar), returns the pylon index (note this is script index, which is 1-based) that last fired the gun, or -1 if the last firing was not from a pylon (can be used in Fired eventhandler)
+
+  <br>
+  All pylons (Not on a component)<br>
+  * animateSource - Arg local, effect global. See [[animateSource]] pylonAction [vehicle player, 1, "animateSource", ["extendBoxSource", 1]];
+groups:
+- Vehicle Loadouts
+syntax:
+- call: !Unary
+  - vehicle
+  - pylon
+  - actionPath
+  - arguments
+  ret:
+  - Anything
+  - Depends on action
+  params:
+  - name: vehicle
+    description: The object carrying the pylon
+    type: Object
+  - name: pylon
+    description: pylon index (index starts from 1) or pylon name (see {{Link|#Example 1}}). Or -1 to access the TransportPylonsComponent of the vehicle
+    type: Unknown
+  - name: actionPath
+    description: |-
+      The path to reach the specific component to send the action to.<br>
+      actionPath is a "." delimited address of the component and action (like animation sources). Or (without a "." a command to the pylon directly)<br>
+      arguments and return type depends on the final action<br>
+      ActionPath examples<br>
+      "CameraComponent.0.SetLightState" with argument bool, returns nothing.<br>
+      "CameraComponent.0.GetLightState" with no argument, returns bool.<br>
+      "CameraComponent.*.SetLightState" wildcard executes the action all components of that type (if there are multiple). Note the return value will be the value of the last executed action
+    type: String
+  - name: arguments
+    description: the action's arguments; depend on the action
+    type: Anything
+    optional: true
+argument_loc: Local
+effect_loc: Local
+since:
+  arma_3:
+    major: 2
+    minor: 22
