@@ -11,7 +11,10 @@ syntax:
     - startOffset
   ret:
   - Unknown
-  - null
+  - |-
+    one array per match, with one array per capture group
+    * match: [[String]] - match
+    * offset: [[Number]] - offset of given match relative to ''haystack'' beginning (the provided ''offset'' is ignored)
   params:
   - name: haystack
     type: String
