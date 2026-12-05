@@ -7,7 +7,15 @@ syntax:
 - call: !Unary customChannelID
   ret:
   - Unknown
-  - null
+  - |-
+    see [[radioChannelCreate]]
+    * colour: [[Color|Color (RGBA)]]
+    * label: [[String]]
+    * callSign: [[String]]
+    * units: [[Array]] of [[Object]]s
+    * sentenceType: [[Boolean]]
+    * inUse: [[Boolean]]
+    * {{GVI|arma3|2.22|size= 0.75}} callSignVoN: [[String]]
   params:
   - name: customChannelID
     description: '[[Channel IDs|custom channel ID]] returned by [[radioChannelCreate]]'
@@ -15,7 +23,15 @@ syntax:
 - call: !Unary option
   ret:
   - Unknown
-  - null
+  - |-
+    see [[radioChannelCreate]]
+    * colour: [[Color|Color (RGBA)]]
+    * label: [[String]]
+    * callSign: [[String]]
+    * units: [[Array]] of [[Object]]s
+    * sentenceType: [[Boolean]]
+    * inUse: [[Boolean]]
+    * callSignVoN: [[String]]
   params:
   - name: option
     description: '[[true]] to return only channels in use, [[false]] to return all available channels'
