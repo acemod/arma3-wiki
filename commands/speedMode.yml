@@ -1,12 +1,16 @@
 name: speedMode
-description: "Returns speed mode of the group, which can be any of the following: \n* '''\"LIMITED\"'''\n* '''\"NORMAL\"'''\n* '''\"FULL\"'''"
+description: Returns speed mode of the group.
 groups:
 - Groups
 syntax:
 - call: !Unary groupName
   ret:
   - String
-  - null
+  - |-
+    speed mode, one of:
+    * {{hl|"LIMITED"}}
+    * {{hl|"NORMAL"}}
+    * {{hl|"FULL"}}
   params:
   - name: groupName
     type: Unknown
