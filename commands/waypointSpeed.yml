@@ -1,19 +1,17 @@
 name: waypointSpeed
-description: |-
-  Gets the waypoint speed.
-
-  Possible values are:
-  * "UNCHANGED"
-  * "LIMITED"
-  * "NORMAL"
-  * "FULL"
+description: Gets the waypoint speed.
 groups:
 - Waypoints
 syntax:
 - call: !Unary waypoint
   ret:
   - String
-  - see description
+  - |-
+    speed mode, one of:
+    * "UNCHANGED"
+    * "LIMITED"
+    * "NORMAL"
+    * "FULL"
   params:
   - name: waypoint
     type: Waypoint
