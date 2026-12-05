@@ -5,8 +5,12 @@ groups:
 syntax:
 - call: !Unary end
   ret:
-  - Unknown
-  - null
+  - ArrayUnknown
+  - |-
+    one of:
+    * [text, title] if old syntax of [[setDebriefingText]] was used)
+    * [text, title, subtitle, picture, background] if [[setDebriefingText]]'s alternative syntax was used
+    * empty array if [[setDebriefingText]] was not used
   params:
   - name: end
     description: end type
