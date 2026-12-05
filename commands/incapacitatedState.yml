@@ -1,16 +1,17 @@
 name: incapacitatedState
-description: |-
-  Returns the incapacitated sub-state of the given unit, when the [[lifeState]] of the unit is "INCAPACITATED". Could be one of:
-  * "UNCONSCIOUS"
-  * "MOVING"
-  * "SHOOTING"
+description: Returns the incapacitated sub-state of the given unit, when the [[lifeState]] of the unit is "INCAPACITATED".
 groups:
 - Object Manipulation
 syntax:
 - call: !Unary person
   ret:
   - String
-  - incapacitated sub-state (see description) or empty string ""
+  - |-
+    incapacitated sub-state, one of:
+    * "UNCONSCIOUS"
+    * "MOVING"
+    * "SHOOTING"
+    * "" - empty string
   params:
   - name: person
     type: Object
