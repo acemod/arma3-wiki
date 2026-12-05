@@ -10,8 +10,20 @@ groups:
 syntax:
 - call: !Unary vehicle
   ret:
-  - ArrayUnknown
-  - see [[weaponsItems]]
+  - Unknown
+  - |-
+    see [[weaponsItems]]
+    * weapon: [[String]]
+    * muzzle: [[String]]
+    * flashlight: [[String]]
+    * optics: [[String]]
+    * primaryMagazine: [[Array]] with [magazine, ammo] - could be empty
+    ** magazine: [[String]]
+    ** ammo: [[Number]]
+    * secondaryMagazine: [[Array]] with [magazine, ammo] - could be empty
+    ** magazine: [[String]]
+    ** ammo: [[Number]]
+    * bipod: [[String]]
   params:
   - name: vehicle
     type: Unknown
@@ -19,8 +31,24 @@ syntax:
   - vehicle
   - extended
   ret:
-  - ArrayUnknown
-  - see [[weaponsItems]]
+  - Unknown
+  - |-
+    see [[weaponsItems]]; the magazines include the muzzle information if ''extended'' is [[true]]
+    * weapon: [[String]]
+    * muzzle: [[String]]
+    * flashlight: [[String]]
+    * optics: [[String]]
+    * primaryMagazine: [[Array]] with [magazine, ammo, muzzle, maxAmmo] - could be empty
+    ** magazine: [[String]]
+    ** ammo: [[Number]]
+    ** muzzle: [[String]]
+    ** maxAmmo: [[Number]]
+    * secondaryMagazine: [[Array]] with [magazine, ammo, muzzle, maxAmmo] - could be empty
+    ** magazine: [[String]]
+    ** ammo: [[Number]]
+    ** muzzle: [[String]]
+    ** maxAmmo: [[Number]]
+    * bipod: [[String]]
   params:
   - name: vehicle
     description: ammobox or vehicle
