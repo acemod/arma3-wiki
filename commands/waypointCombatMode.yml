@@ -6,7 +6,14 @@ syntax:
 - call: !Unary waypoint
   ret:
   - String
-  - one of "BLUE", "GREEN", "WHITE", "YELLOW" and "RED" or "ERROR"
+  - |-
+    combat mode, one of:
+    * "BLUE"
+    * "GREEN"
+    * "WHITE"
+    * "YELLOW"
+    * "RED"
+    * "ERROR"
   params:
   - name: waypoint
     type: Waypoint
