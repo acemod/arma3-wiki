@@ -1,12 +1,17 @@
 name: cameraView
-description: "Returns mode of active camera view. Mode is one of: \n* \"INTERNAL\" (1st person)\n* \"EXTERNAL\" (3rd person)\n* \"GUNNER\" (optics / sights)\n* \"GROUP\" (commander view)"
+description: Returns mode of active camera view.
 groups:
 - Camera Control
 syntax:
 - call: Nular
   ret:
   - String
-  - null
+  - |-
+    camera view mode, one of:
+    * "INTERNAL" (1st person)
+    * "EXTERNAL" (3rd person)
+    * "GUNNER" (optics / sights)
+    * "GROUP" (commander view)
   params: []
 argument_loc: Unspecified
 effect_loc: Unspecified
