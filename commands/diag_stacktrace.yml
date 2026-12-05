@@ -6,7 +6,12 @@ syntax:
 - call: Nular
   ret:
   - Unknown
-  - null
+  - |-
+    function name
+    * _lineNumber: [[Number]] - line number
+    * _scopeName: [[String]] - scope name
+    * _variablesHashmap: [[HashMap]] - all local variables
+    Each frame can be read with <sqf inline>params ["_functionName", "_lineNumber", "_scopeName", "_variablesHashmap"];</sqf>
   params: []
 argument_loc: Unspecified
 effect_loc: Unspecified
