@@ -1,20 +1,19 @@
 name: assignedTeam
-description: |-
-  Returns the team the unit belongs to. Possible values:
-
-  * {{hl|"MAIN"}} (default and white)
-  * {{hl|"RED"}}
-  * {{hl|"GREEN"}}
-  * {{hl|"BLUE"}}
-  * {{hl|"YELLOW"}}
-  * {{GVI|arma3|1.94}} {{hl|""}} if given unit is [[objNull]] or [[remoteControl]]ling another unit
+description: Returns the team the unit belongs to.
 groups:
 - Object Manipulation
 syntax:
 - call: !Unary unitName
   ret:
-  - Unknown
-  - null
+  - String
+  - |-
+    team, one of:
+    * {{hl|"MAIN"}} (default and white)
+    * {{hl|"RED"}}
+    * {{hl|"GREEN"}}
+    * {{hl|"BLUE"}}
+    * {{hl|"YELLOW"}}
+    * {{GVI|arma3|1.94}} {{hl|""}} if given unit is [[objNull]] or [[remoteControl]]ling another unit (before, [[Nothing]] was returned)
   params:
   - name: unitName
     type: Object
