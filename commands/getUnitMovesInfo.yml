@@ -8,7 +8,16 @@ syntax:
 - call: !Unary unit
   ret:
   - Unknown
-  - null
+  - |-
+    moveProgress: [[Number]] - move progress in range 0-1
+    * 1 - moveTime: [[Number]] - move elapsed time ({{hl|move progress * move duration}})
+    * 2 - moveDuration: [[Number]] - move duration in seconds
+    * 3 - moveFactor: [[Number]] - move blend factor
+    * 4 - rtmStep: [[Vector3D]] - rtm step (how many meters the unit will move after finishing the animation)
+    * 5 - gestureProgress: [[Number]] - gesture progress in range 0-1
+    * 6 - gestureTime: [[Number]] - gesture elapsed time ({{hl|gesture progress * gesture duration}})
+    * 7 - gestureDuration: [[Number]] - gesture duration in seconds
+    * 8 - gestureFactor: [[Number]] - gesture blend factor
   params:
   - name: unit
     type: Object
