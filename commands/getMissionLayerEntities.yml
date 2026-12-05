@@ -11,7 +11,11 @@ syntax:
 - call: !Unary layerName
   ret:
   - Unknown
-  - null
+  - |-
+    empty array if the layer does not exist
+    * objects: [[Array]] of [[Object]]s
+    * markers: [[Array]] of [[String]]s
+    * {{GVI|arma3|2.14|size= 0.75}} groups: [[Array]] of [[Group]]s
   params:
   - name: layerName
     type: Unknown
