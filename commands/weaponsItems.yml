@@ -12,7 +12,14 @@ syntax:
 - call: !Unary vehicle
   ret:
   - Unknown
-  - null
+  - |-
+    could be empty
+    ** magazine: [[String]]
+    ** ammo: [[Number]]
+    * secondaryMagazine: [[Array]] with [magazine, ammo] - could be empty
+    ** magazine: [[String]]
+    ** ammo: [[Number]]
+    * bipod: [[String]]
   params:
   - name: vehicle
     description: unit or vehicle
@@ -22,7 +29,18 @@ syntax:
   - extended
   ret:
   - Unknown
-  - null
+  - |-
+    could be empty
+    ** magazine: [[String]]
+    ** ammo: [[Number]]
+    ** muzzle: [[String]]
+    ** maxAmmo: [[Number]]
+    * secondaryMagazine: [[Array]] with [magazine, ammo, muzzle, maxAmmo] - could be empty
+    ** magazine: [[String]]
+    ** ammo: [[Number]]
+    ** muzzle: [[String]]
+    ** maxAmmo: [[Number]]
+    * bipod: [[String]]
   params:
   - name: vehicle
     description: unit or vehicle
