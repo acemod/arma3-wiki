@@ -9,7 +9,18 @@ syntax:
 - call: !Unary vehicle
   ret:
   - Unknown
-  - null
+  - |-
+    pylon index
+    * name: [[String]] - pylon name
+    * turret: [[Turret Path]] - assigned turret
+    * magazine: [[String]] - magazine class name
+    * ammo: [[Number]] - magazine ammo count
+    * detail: [[String]] - magazine detail, see [[currentMagazineDetail]]
+    * {{GVI|arma3|2.20|size= 0.75}} transform: [[Array]] with [relativePos, relativeDir, relativeUp]
+    ** relativePos: [[Vector3D]]
+    ** relativeDir: [[Vector3D]]
+    ** relativeUp: [[Vector3D]]
+    * {{GVI|arma3|2.22|size= 0.75}} podObject: [[Object]]
   params:
   - name: vehicle
     type: Object
