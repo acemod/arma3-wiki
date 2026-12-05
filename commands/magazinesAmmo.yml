@@ -7,7 +7,9 @@ syntax:
 - call: !Unary vehicle
   ret:
   - Unknown
-  - null
+  - |-
+    magazine class name
+    * ammo: [[Number]] - magazine ammo count
   params:
   - name: vehicle
     description: unit or vehicle or container. When transport is supplied, the command returns vehicle's magazines not the cargo. When container is supplied, the command behaves identically to [[magazinesAmmoCargo]]
@@ -17,7 +19,9 @@ syntax:
   - includeEmpty
   ret:
   - Unknown
-  - null
+  - |-
+    magazine class name
+    * ammo: [[Number]] - magazine ammo count
   params:
   - name: vehicle
     description: unit or vehicle.
