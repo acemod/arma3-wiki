@@ -1,20 +1,20 @@
 name: rank
-description: |-
-  Returns the rank of the given unit. Rank can be one of the following:
-  * {{hl|"PRIVATE"}}
-  * {{hl|"CORPORAL"}}
-  * {{hl|"SERGEANT"}}
-  * {{hl|"LIEUTENANT"}}
-  * {{hl|"CAPTAIN"}}
-  * {{hl|"MAJOR"}}
-  * {{hl|"COLONEL"}}
+description: Returns the rank of the given unit.
 groups:
 - Unit Identity
 syntax:
 - call: !Unary unit
   ret:
   - String
-  - null
+  - |-
+    rank, one of:
+    * {{hl|"PRIVATE"}}
+    * {{hl|"CORPORAL"}}
+    * {{hl|"SERGEANT"}}
+    * {{hl|"LIEUTENANT"}}
+    * {{hl|"CAPTAIN"}}
+    * {{hl|"MAJOR"}}
+    * {{hl|"COLONEL"}}
   params:
   - name: unit
     type: Object
