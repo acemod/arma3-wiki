@@ -6,7 +6,11 @@ syntax:
 - call: !Unary vehicle
   ret:
   - Unknown
-  - null
+  - |-
+    0: no need, 1: maximum need
+    * repair: [[Number]] in range 0..1
+    * refuel: [[Number]] in range 0..1
+    * rearm: [[Number]] in range 0..1
   params:
   - name: vehicle
     type: Object
