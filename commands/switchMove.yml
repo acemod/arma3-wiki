@@ -51,12 +51,12 @@ syntax:
     description: entry from {{hl|"CfgMovesMaleSdr" >> "states"}} or {{hl|"CfgGesturesMale" >> "states"}}
     type: String
   - name: time
-    description: normalized time, in range 0..1, where 0 = beginning of the animation, and 1 = end of the animation
+    description: normalized time, where 0 = beginning of the animation, and 1 = end of the animation
     type: Number
     optional: true
     default: '0'
   - name: blendFactor
-    description: how much to blend the current animation with the new animation, in range 0..1, where 0 = current animation, and 1 = new animation. When 1 is used, the switching is instant (not smooth), similar to the first syntax.
+    description: how much to blend the current animation with the new animation, where 0 = current animation, and 1 = new animation. When 1 is used, the switching is instant (not smooth), similar to the first syntax.
     type: Number
     optional: true
     default: '1'
