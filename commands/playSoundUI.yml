@@ -11,15 +11,15 @@ syntax:
   - offset
   - loop
   ret:
-  - Number
-  - id of the sound (0..65535) since {{GVI|arma3|2.12|size= 0.75}} (was [[Nothing]] before that)
+  - Unknown
+  - id of the sound since {{GVI|arma3|2.12|size= 0.75}} (was [[Nothing]] before that)
   params:
   - name: sound
     description: '[[CfgSounds]] class or file as used in [[playSound3D]] (see [[Arma 3: Sound Files]] for available file names)'
     type: String
   - name: volume
-    description: sound volume clamped in range 0..5
-    type: Number
+    description: sound volume, clamped to this range
+    type: Unknown
     optional: true
     default: '1'
   - name: soundPitch
